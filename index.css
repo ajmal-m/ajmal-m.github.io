@@ -1,0 +1,57 @@
+nav{
+    display: flex;
+    gap: 20px;
+}
+
+nav a{
+    color: rgb(102, 15, 184);
+}
+
+nav a:hover{
+    color: blue;
+}
+
+#Contact{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#Contact form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: rgb(133, 124, 113);
+    padding: 20px;
+    border-radius: 4px;
+}
+
+#Contact input[type="text"],
+#Contact input[type="email"]{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#Contact form div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#Contact form div label{
+    color: white;
+}
+
+#Contact button{
+    padding: 10px 15px;
+    background-color: rgb(102, 15, 184);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#Contact button:hover{
+    background-color: blue;
+}
